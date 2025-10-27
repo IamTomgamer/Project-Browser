@@ -1,0 +1,21 @@
+{
+    "Tom Helder": {
+        "age": 17,
+        "skills": [
+            "Design",
+            "Mcreator",
+            "Blender"
+        ]
+
+    },
+    "Joah Van Loon": {
+        "age": 14,
+        "skills": [
+
+        ],
+        "known from":[
+            "Church",
+            "D&D"
+        ]
+    }
+}

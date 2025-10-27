@@ -1,0 +1,14 @@
+{
+	"Project": "Project2",
+	"category": "Design",
+	"tags": [
+		"Product",
+		"Multimedia",
+		"Retro-gaming",
+        "Physical Media"
+	],
+	"apps": [
+		"Godot"
+	],
+	"creator": "Tom Helder"
+}

@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://5uqvet76rbo2"]
+
+[ext_resource type="Script" uid="uid://d08bxfu303ukt" path="res://Scripts/project_card.gd" id="1_cng7w"]
+[ext_resource type="Theme" uid="uid://btrvp6vjv1lcn" path="res://Themes/ProjectCard.tres" id="1_g01ee"]
+[ext_resource type="Texture2D" uid="uid://d34r22fjoo0qo" path="res://icon.svg" id="2_r4cdb"]
+
+[node name="VBoxContainer" type="VBoxContainer"]
+custom_minimum_size = Vector2(270, 300)
+offset_right = 260.0
+offset_bottom = 300.0
+rotation = -0.000142008
+script = ExtResource("1_cng7w")
+
+[node name="OpenButton" type="Button" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_g01ee")
+text = "ProjectName"
+icon = ExtResource("2_r4cdb")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[connection signal="pressed" from="OpenButton" to="." method="_on_button_pressed"]
